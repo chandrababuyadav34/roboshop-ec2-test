@@ -1,0 +1,16 @@
+# Ignore Terraform build folders and files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform.lock.hcl
+crash.log
+.terragrunt-cache/
+
+# IDE/OS files
+.DS_Store
+Thumbs.db
+
+# Personal testing folder
+testing/
